@@ -1,0 +1,77 @@
+{
+    "Nanisha": {
+        "password": "abcd",
+        "role": "admin",
+        "student_id": null,
+        "first_login": false
+    },
+    "Preetha": {
+        "password": "sql",
+        "role": "admin",
+        "student_id": null,
+        "first_login": false
+    },
+    "102": {
+        "password": "sak",
+        "role": "user",
+        "student_id": 102,
+        "first_login": false,
+        "name": "Sakshi"
+    },
+    "103": {
+        "password": "1234",
+        "role": "user",
+        "student_id": 103,
+        "first_login": true,
+        "name": "Sourabh"
+    },
+    "104": {
+        "password": "1234",
+        "role": "user",
+        "student_id": 104,
+        "first_login": true,
+        "name": "Samrudhi"
+    },
+    "105": {
+        "password": "1234",
+        "role": "user",
+        "student_id": 105,
+        "first_login": true,
+        "name": "Joy"
+    },
+    "106": {
+        "password": "1234",
+        "role": "user",
+        "student_id": 106,
+        "first_login": true,
+        "name": "Smith"
+    },
+    "107": {
+        "password": "1234",
+        "role": "user",
+        "student_id": 107,
+        "first_login": true,
+        "name": "Josh"
+    },
+    "108": {
+        "password": "1234",
+        "role": "user",
+        "student_id": 108,
+        "first_login": true,
+        "name": "James"
+    },
+    "101": {
+        "password": "1234",
+        "role": "user",
+        "student_id": 101,
+        "first_login": true,
+        "name": "Luke"
+    },
+    "109": {
+        "password": "sam123",
+        "role": "user",
+        "student_id": 109,
+        "first_login": false,
+        "name": "Sam"
+    }
+}
